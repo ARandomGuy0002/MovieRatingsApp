@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37027.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieRatingsApp", "MovieRatingsApp\MovieRatingsApp.csproj", "{8CACA0BC-C99F-419E-B988-D8E060775AD7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8CACA0BC-C99F-419E-B988-D8E060775AD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CACA0BC-C99F-419E-B988-D8E060775AD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CACA0BC-C99F-419E-B988-D8E060775AD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CACA0BC-C99F-419E-B988-D8E060775AD7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8E38A6CD-D83E-4EAF-ABCC-DE9C72FF1E3B}
+	EndGlobalSection
+EndGlobal

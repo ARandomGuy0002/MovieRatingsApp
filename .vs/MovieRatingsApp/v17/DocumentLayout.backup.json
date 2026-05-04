@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\MovieRatingsApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|e:\\movieratingsapp\\movieratingsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|solutionrelative:movieratingsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|e:\\movieratingsapp\\movieratingsapp\\helpers\\consolehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|solutionrelative:movieratingsapp\\helpers\\consolehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|e:\\movieratingsapp\\movieratingsapp\\models\\movieaveragerating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|solutionrelative:movieratingsapp\\models\\movieaveragerating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|e:\\movieratingsapp\\movieratingsapp\\helpers\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|solutionrelative:movieratingsapp\\helpers\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|e:\\movieratingsapp\\movieratingsapp\\services\\ratingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|solutionrelative:movieratingsapp\\services\\ratingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|e:\\movieratingsapp\\movieratingsapp\\services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|solutionrelative:movieratingsapp\\services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|e:\\movieratingsapp\\movieratingsapp\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|solutionrelative:movieratingsapp\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|e:\\movieratingsapp\\movieratingsapp\\models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CACA0BC-C99F-419E-B988-D8E060775AD7}|MovieRatingsApp\\MovieRatingsApp.csproj|solutionrelative:movieratingsapp\\models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DatabaseSeeder.cs",
+              "DocumentMoniker": "E:\\MovieRatingsApp\\MovieRatingsApp\\Helpers\\DatabaseSeeder.cs",
+              "RelativeDocumentMoniker": "MovieRatingsApp\\Helpers\\DatabaseSeeder.cs",
+              "ToolTip": "E:\\MovieRatingsApp\\MovieRatingsApp\\Helpers\\DatabaseSeeder.cs",
+              "RelativeToolTip": "MovieRatingsApp\\Helpers\\DatabaseSeeder.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAgwA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:47:20.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConsoleHelper.cs",
+              "DocumentMoniker": "E:\\MovieRatingsApp\\MovieRatingsApp\\Helpers\\ConsoleHelper.cs",
+              "RelativeDocumentMoniker": "MovieRatingsApp\\Helpers\\ConsoleHelper.cs",
+              "ToolTip": "E:\\MovieRatingsApp\\MovieRatingsApp\\Helpers\\ConsoleHelper.cs",
+              "RelativeToolTip": "MovieRatingsApp\\Helpers\\ConsoleHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:41:06.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RatingService.cs",
+              "DocumentMoniker": "E:\\MovieRatingsApp\\MovieRatingsApp\\Services\\RatingService.cs",
+              "RelativeDocumentMoniker": "MovieRatingsApp\\Services\\RatingService.cs",
+              "ToolTip": "E:\\MovieRatingsApp\\MovieRatingsApp\\Services\\RatingService.cs",
+              "RelativeToolTip": "MovieRatingsApp\\Services\\RatingService.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAcwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:39:08.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MovieService.cs",
+              "DocumentMoniker": "E:\\MovieRatingsApp\\MovieRatingsApp\\Services\\MovieService.cs",
+              "RelativeDocumentMoniker": "MovieRatingsApp\\Services\\MovieService.cs",
+              "ToolTip": "E:\\MovieRatingsApp\\MovieRatingsApp\\Services\\MovieService.cs",
+              "RelativeToolTip": "MovieRatingsApp\\Services\\MovieService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwEUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:38:02.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MovieAverageRating.cs",
+              "DocumentMoniker": "E:\\MovieRatingsApp\\MovieRatingsApp\\Models\\MovieAverageRating.cs",
+              "RelativeDocumentMoniker": "MovieRatingsApp\\Models\\MovieAverageRating.cs",
+              "ToolTip": "E:\\MovieRatingsApp\\MovieRatingsApp\\Models\\MovieAverageRating.cs",
+              "RelativeToolTip": "MovieRatingsApp\\Models\\MovieAverageRating.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:36:11.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Rating.cs",
+              "DocumentMoniker": "E:\\MovieRatingsApp\\MovieRatingsApp\\Models\\Rating.cs",
+              "RelativeDocumentMoniker": "MovieRatingsApp\\Models\\Rating.cs",
+              "ToolTip": "E:\\MovieRatingsApp\\MovieRatingsApp\\Models\\Rating.cs",
+              "RelativeToolTip": "MovieRatingsApp\\Models\\Rating.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:35:30.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "E:\\MovieRatingsApp\\MovieRatingsApp\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "MovieRatingsApp\\Models\\Movie.cs",
+              "ToolTip": "E:\\MovieRatingsApp\\MovieRatingsApp\\Models\\Movie.cs",
+              "RelativeToolTip": "MovieRatingsApp\\Models\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:34:29.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\MovieRatingsApp\\MovieRatingsApp\\Program.cs",
+              "RelativeDocumentMoniker": "MovieRatingsApp\\Program.cs",
+              "ToolTip": "E:\\MovieRatingsApp\\MovieRatingsApp\\Program.cs",
+              "RelativeToolTip": "MovieRatingsApp\\Program.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAAKwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:30:17.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
